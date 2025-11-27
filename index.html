@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+        let num_1 = parseFloat(prompt("Enter the first number:"));
+        let op = prompt("Enter the operator (+, -, *, /):");
+        let num_2 = parseFloat(prompt("Enter the second number:"));
+        let result;
+        if (op === "+") {
+            result = num_1 + num_2;
+        } 
+        else if (op === "-") {
+            result = num_1 - num_2;
+        } 
+        else if (op === "*") {
+            result = num_1 * num_2;
+        } 
+        else if (op === "/") {
+            if (num_2 !== 0) {
+                result = num_1 / num_2;
+            } 
+            else {
+                result = "Division by zero is not allowed";
+            }
+        } 
+        else {
+            result = "Invalid operator";
+        }
+        alert(`Result is: ${result}`);
+    </script>
+</body>
+</html>
